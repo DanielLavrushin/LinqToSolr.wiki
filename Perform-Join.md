@@ -1,13 +1,13 @@
 You can perfom simple join request.
 
 Assuming you have a model of 2 classes/cores User and Company:
-  `  `
-      `public class User`
-      `{`
-            `[LinqToSolrKey("id")]`
-            `public int id { get; set; }`
-            `public string name { get; set; }`
-      `}`
+
+      `public class User
+      {
+            [LinqToSolrKey("id")]
+            public int id { get; set; }
+            public string name { get; set; }
+      }`
 
 
       `public class Company`
